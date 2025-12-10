@@ -1,0 +1,145 @@
+// Русская версия
+<LessonParagraph>
+  <span style={{ color: '#4CAF50', fontSize: '1.2em' }}>✍️ 3. Кандзи (漢字)</span>
+</LessonParagraph>
+
+<LessonParagraph>
+  <span style={{ color: '#4CAF50', fontSize: '1.1em' }}>📌 Что это:</span>
+</LessonParagraph>
+
+<LessonParagraph style={{ paddingLeft: '20px' }}>
+  Иероглифы китайского происхождения. Каждый знак — это корень со значением, а не просто звук. Так как их очень много и у каждого несколько произношений, таблица приводится не будет, иероглифы будут учиться по контексту
+</LessonParagraph>
+
+<LessonParagraph>
+  <span style={{ color: '#4CAF50', fontSize: '1.1em' }}>📚 Используется для:</span>
+</LessonParagraph>
+
+<LessonParagraph style={{ paddingLeft: '20px' }}>
+  • Основных смысловых слов: существительных, глаголов, прилагательных
+</LessonParagraph>
+
+<LessonParagraph style={{ paddingLeft: '20px' }}>
+  • Сложных слов (например: 電話 — телефон)
+</LessonParagraph>
+
+<LessonParagraph>
+  <span style={{ color: '#4CAF50', fontSize: '1.1em' }}>🧠 Пример:</span>
+</LessonParagraph>
+
+<LessonParagraph style={{ paddingLeft: '20px' }}>
+  • 山 (やま) — гора
+</LessonParagraph>
+
+<LessonParagraph style={{ paddingLeft: '20px' }}>
+  • 食べる（たべる）— есть
+</LessonParagraph>
+
+<LessonParagraph style={{ paddingLeft: '20px' }}>
+  • 学校（がっこう）— школа
+</LessonParagraph>
+
+<LessonParagraph>
+  <span style={{ color: '#4CAF50', fontSize: '1.1em' }}>✅ Кандзи может иметь несколько чтений:</span>
+</LessonParagraph>
+
+<LessonParagraph style={{ paddingLeft: '20px' }}>
+  • 音読み（おんよみ）— "китайское" чтение
+</LessonParagraph>
+
+<LessonParagraph style={{ paddingLeft: '20px' }}>
+  • 訓読み（くんよみ）— "японское" чтение
+</LessonParagraph>
+
+<LessonParagraph>
+  <span style={{ color: '#4CAF50', fontSize: '1.1em' }}>🧩 Комбинирование</span>
+</LessonParagraph>
+
+<LessonParagraph style={{ paddingLeft: '20px' }}>
+  В одном предложении часто смешиваются все три системы:
+</LessonParagraph>
+
+<LessonParagraph style={{ paddingLeft: '40px' }}>
+  私はパンを食べました。<br/>
+  (わたし は パン を たべました。)<br/>
+  Я ел хлеб.
+</LessonParagraph>
+
+<LessonParagraph style={{ paddingLeft: '40px' }}>
+  私 — кандзи<br/>
+  は, を, ました — хирагана<br/>
+  パン — катакана (заимствованное слово "хлеб")
+</LessonParagraph>
+
+// Английская версия
+<LessonParagraph>
+  <span style={{ color: '#4CAF50', fontSize: '1.2em' }}>✍️ 3. Kanji (漢字)</span>
+</LessonParagraph>
+
+<LessonParagraph>
+  <span style={{ color: '#4CAF50', fontSize: '1.1em' }}>📌 What is it:</span>
+</LessonParagraph>
+
+<LessonParagraph style={{ paddingLeft: '20px' }}>
+  Characters of Chinese origin. Each character represents a root with meaning, not just a sound. Since there are many of them and each has several pronunciations, a chart is not provided here; kanji will be learned in context.
+</LessonParagraph>
+
+<LessonParagraph>
+  <span style={{ color: '#4CAF50', fontSize: '1.1em' }}>📚 Used for:</span>
+</LessonParagraph>
+
+<LessonParagraph style={{ paddingLeft: '20px' }}>
+  • Main content words: nouns, verbs, adjectives
+</LessonParagraph>
+
+<LessonParagraph style={{ paddingLeft: '20px' }}>
+  • Compound words (e.g., 電話 — telephone)
+</LessonParagraph>
+
+<LessonParagraph>
+  <span style={{ color: '#4CAF50', fontSize: '1.1em' }}>🧠 Examples:</span>
+</LessonParagraph>
+
+<LessonParagraph style={{ paddingLeft: '20px' }}>
+  • 山 (やま, yama) — mountain
+</LessonParagraph>
+
+<LessonParagraph style={{ paddingLeft: '20px' }}>
+  • 食べる（たべる, taberu）— to eat
+</LessonParagraph>
+
+<LessonParagraph style={{ paddingLeft: '20px' }}>
+  • 学校（がっこう, gakkou）— school
+</LessonParagraph>
+
+<LessonParagraph>
+  <span style={{ color: '#4CAF50', fontSize: '1.1em' }}>✅ Kanji can have multiple readings:</span>
+</LessonParagraph>
+
+<LessonParagraph style={{ paddingLeft: '20px' }}>
+  • 音読み（おんよみ, on-yomi）— "Chinese" reading
+</LessonParagraph>
+
+<LessonParagraph style={{ paddingLeft: '20px' }}>
+  • 訓読み（くんよみ, kun-yomi）— "Japanese" reading
+</LessonParagraph>
+
+<LessonParagraph>
+  <span style={{ color: '#4CAF50', fontSize: '1.1em' }}>🧩 Combining Writing Systems</span>
+</LessonParagraph>
+
+<LessonParagraph style={{ paddingLeft: '20px' }}>
+  All three writing systems are often mixed in a single sentence:
+</LessonParagraph>
+
+<LessonParagraph style={{ paddingLeft: '40px' }}>
+  私はパンを食べました。<br/>
+  (わたし は パン を たべました。)<br/>
+  I ate bread.
+</LessonParagraph>
+
+<LessonParagraph style={{ paddingLeft: '40px' }}>
+  私 — kanji<br/>
+  は, を, ました — hiragana<br/>
+  パン — katakana (foreign word "bread")
+</LessonParagraph> 
